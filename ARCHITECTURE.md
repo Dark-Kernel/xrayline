@@ -4,7 +4,7 @@
 The most basic we can get is 
 
 Input  => Decisions steps []   => Output
-       [Here we can do things]
+
 
 
 ---
