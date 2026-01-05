@@ -1,6 +1,11 @@
 # X-Ray SDK and API: Architecture
 
-This document outlines the architecture for the X-Ray SDK and API, a system designed to provide deep visibility into multi-step, non-deterministic processes.
+
+The most basic we can get is 
+
+Input  => Decisions steps []   => Output
+       [Here we can do things]
+
 
 ---
 
